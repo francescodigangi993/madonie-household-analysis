@@ -1,6 +1,6 @@
 """Checks A1, A2, A4, A5, A6 directly on the raw MEF files (standard library only).
 
-Run from the project root:  python src/check_raw.py
+Run from the project root:  python src/02.check_raw.py
 Writes the report to output/check_raw.txt
 """
 import csv
